@@ -1,5 +1,3 @@
-# Orion
-
 ![Orion project banner](orion-banner.png)
 
 <p align="center">
