@@ -15,7 +15,7 @@ Orion collects job vacancies from public sources and provides them through a RES
 ## Architecture
 
 <p align="center">
-   ![Orion architecture diagram](diagramm.png)
+  <img src="diagramm.png" alt="Orion architecture diagram">
 </p>
 
 ## Run with Docker
